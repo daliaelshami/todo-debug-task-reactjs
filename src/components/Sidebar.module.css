@@ -1,11 +1,12 @@
-.side-bar {
+.sidebar {
   width: 260px;
-  background-color: #1a1a2e;
+  background-color: #18182e;
   min-height: 100vh;
   transition: all 0.3s;
 }
 
-.activeLink {
-  background-color: #16213e;
-  border-left: 4px solid #0f3460;
+
+.NavLink {
+  background-color: #131d38;
+  border-left: 4px solid #0a2b53;
 }
